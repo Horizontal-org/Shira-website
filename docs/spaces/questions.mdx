@@ -53,10 +53,6 @@ A question's content is the actual email or message that you draft to display in
 
 This can include any elements that are usually part of emails or messages in real life: text, images, file attachments, links, etc. 
 
-<Note>
-For email questions, an advanced HTML editor is available to create HTML-formatted emails.
-</Note>
-
 ## Explanations {/* #explanations */}
 Explanations are short snippets of text that you can create to explain to learners why the email or message in the question may be a phishing attack or not. Explanations will be displayed after a learner answers a question, and highlight specific elements in the question. 
 
@@ -78,6 +74,17 @@ To add a variable, type the following in the question's content:
 Variables work slightly differently in public and private quizzes:
 * In public quizzes, the name and email address displayed are drawn from what the learner entered or auto-generated during quiz setup.
 * In private quizzes,  the name and email address displayed are drawn from the learner's information as they were configured when the learner was invited to the Space.
+
+## Advanced HTML editor
+For email questions specifically, an HTML editor allows you to move beyond plain text and create HTML-formatted email questions that display buttons and other UI elements that are common in advanced phishing attacks. 
+
+You can use the HTML editor using several different methods depending on your technical comfort level:
+* Manual Drafting: Write the HTML and inline CSS directly within the editor.
+* External Editors: Use a third-party online HTML editor to build and preview the design visually before copying the final code into the app.
+* Direct Replication: Copy the source HTML directly from a real-world email within a client (such as Gmail or Outlook) to perfectly mirror the layout and styling of a specific target communication.
+
+*Adding explanations:*
+While in the basic editor, adding explanations simply requires selecting the target element (text, image, etc) and clicking the "add explanation" button, in an HTML question you must select the specific div or HTML element you want to point to and click "add explanation". 
 
 ## Exporting and importing questions {/* #export-import */}
 Each question can be exported as a .zip file. The .zip file contains a question's content, metadata, and assets (such as images).
