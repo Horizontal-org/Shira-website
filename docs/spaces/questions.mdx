@@ -11,25 +11,28 @@ import { Note } from '@site/src/components/Admonitions';
 
 Quiz questions are where the learning happens in Shira. This is where you show your learners an email or message, and ask them: does this look like phishing? 
 
-Each question is made up of several components:
-* [The question’s preferences](#preferences) 
-* [An app](#app)
-* [The question's content](#content)
-* [Variables](#variables)
-* [Explanations](#explanations)
+Here are the importance pieces to build your quiz questions:
+* [Three ways to create a question](#create)
+* [Set your question preferences](#preferences)
+* [Select an app](#app)
+* [Create the question's content](#content)
+* [Add explanations](#explanations)
+* [Include variables](#variables)
+* [Advanced HTML editor](#advanced-html-editor)
+* [Exporting and importing questions](#export-import)
 
-
-## Creating a question {/* #create */}
+## Three ways to create a question {/* #create */}
 To create questions and add them to your quiz, you have two options:
 1. You can create questions from scratch and configure each of the questions' components yourself. 
 2. You can use ready-made [templates](/templates). If you use a template, you can use it as is or adapt it to your specific context and needs.
+3. You can import a question from a previously-exported file.
 
-## Question preferences {/* #preferences */}
+## Set your question preferences {/* #preferences */}
 When you create a question, you must: 
 - Name the question: this name, like "Invitation to conference" or "Suspicious login notification", helps you recognize the questions you create. A question's name is only visible to space admins; learners never see it when they take a quiz. 
 - Tell Shira whether the email or message you're creating is *phishing* or *legitimate*. This will allow Shira to determine whether a user's response is correct. 
 
-## An app {/* #app */}
+## Select an app {/* #app */}
 An *app* is an interface that looks exactly like the actual app or platform your learners use every day: Gmail, Outlook, SMS, WhatsApp, etc. 
 
 With apps, Shira shows an email or message exactly how it would be in real life. This means that when they face a real-life phishing attack, learners will be more likely to know where to look for clues that it is phishing. 
@@ -40,18 +43,20 @@ Currently, Shira supports the following apps:
 - SMS
 - WhatsApp
 - Facebook Messenger
+- Instagram
+- Telegram
 - Dating App
 
 <Note>
 [Let us know](/contact) if your team relies on apps that aren't in this list and that you would like to see in Shira!
 </Note>
 
-## The question's content {/* #content */}
+## Create the question's content {/* #content */}
 A question's content is the actual email or message that you draft to display in the quiz question. 
 
 This can include any elements that are usually part of emails or messages in real life: text, images, file attachments, links, etc. 
 
-## Explanations {/* #explanations */}
+## Add explanations {/* #explanations */}
 Explanations are short snippets of text that you can create to explain to learners why the email or message in the question may be a phishing attack or not. Explanations will be displayed after a learner answers a question, and highlight specific elements in the question. 
 
 When you create a question, each explanation must be linked to an element in the question, such as:
@@ -62,7 +67,7 @@ When you create a question, each explanation must be linked to an element in the
 
 The order of explanations that you see when you create the questions is the same order in which the questions are presented to learners during the quiz.
 
-## Variables {/* #variables */}
+## Include variables {/* #variables */}
 Variables are placeholders that you can use to insert personalized information into a question.
 
 To add a variable, type the following in the question's content:
@@ -72,6 +77,18 @@ To add a variable, type the following in the question's content:
 Variables work slightly differently in public and private quizzes:
 * In public quizzes, the name and email address displayed are drawn from what the learner entered or auto-generated during quiz setup.
 * In private quizzes,  the name and email address displayed are drawn from the learner's information as they were configured when the learner was invited to the Space.
+
+## Advanced HTML editor
+For email questions specifically, an HTML editor allows you to move beyond plain text and create HTML-formatted email questions that display buttons and other UI elements that are common in advanced phishing attacks. 
+
+You can use the HTML editor using several different methods depending on your technical comfort level:
+* Manual drafting: Write the HTML and inline CSS directly within the editor.
+* External editors: Use a third-party online HTML editor to build and preview the design visually before copying the final code into the app.
+* Direct replication: Copy the source HTML directly from a real-world email within a client (such as Gmail or Outlook) to perfectly mirror the layout and styling of a specific target communication.
+
+**Adding explanations:**
+
+While in the basic editor, adding explanations simply requires selecting the target element (text, image, etc) and clicking the "add explanation" button, in an HTML question you must select the specific div or HTML element you want to point to and click "add explanation". 
 
 ## Exporting and importing questions {/* #export-import */}
 Each question can be exported as a .zip file. The .zip file contains a question's content, metadata, and assets (such as images).

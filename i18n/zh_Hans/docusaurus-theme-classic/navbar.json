@@ -32,7 +32,7 @@
         "description": "Navbar item with label Sign up/Log in"
     },
     "item.label.What is Phishing?": {
-        "message": "什么是钓鱼？",
+        "message": "什么是网络钓鱼？",
         "description": "Navbar item with label What is Phishing?"
     },
     "item.label.Why phishing quizzes?": {
